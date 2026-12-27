@@ -74,13 +74,13 @@ Y8888P'Y888P'Y8P'Y888P'Y8888P                        Y8888P'Y888P'Y8P'Y888P'Y888
 ### Installation & Local Development
 
 ```bash
-git clone https://github.com/<your-username>/<your-repo>.git
-cd <your-repo>
+git clone https://github.com/<your-username>/dork_knight.git
+cd dork_knight
 
 # Install dependencies
 npm install
 # Note: If you encounter an esbuild/vite peer dependency conflict, use:
-# npm install --legacy-peer-deps
+# npm install --legacy-peer-deps (temporary fix) 
 
 # Start the development server
 npm run dev
